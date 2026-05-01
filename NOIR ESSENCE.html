@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIR ESSENCE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 25px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+nav h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1974') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), #0a0a0a);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    letter-spacing: 4px;
+}
+
+.hero p {
+    margin-top: 20px;
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* SECTION */
+section {
+    padding: 120px 80px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.card {
+    background: #111;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #1a1a1a;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* IMAGE SECTION */
+.image-section {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1615634262417-d0c91c3c4b6d?q=80&w=1974') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.image-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+}
+
+/* FOOTER */
+footer {
+    padding: 60px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #222;
+}
+
+/* ANIMATION */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 20px;
+    }
+
+    section {
+        padding: 80px 20px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>NOIR ESSENCE</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Collection</a></li>
+        <li><a href="#">Story</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div class="hero-content">
+        <h2>Define Your Presence</h2>
+        <p>Luxury fragrances crafted for identity, power, and elegance</p>
+    </div>
+</div>
+
+<section>
+    <h2 class="section-title fade-in">Signature Collection</h2>
+    <div class="grid">
+        <div class="card fade-in">
+            <h3>Midnight Oud</h3>
+            <p>Deep woody intensity blended with exotic spices and dark amber.</p>
+        </div>
+        <div class="card fade-in">
+            <h3>Velvet Smoke</h3>
+            <p>A mysterious fusion of tobacco, vanilla, and warm musk.</p>
+        </div>
+        <div class="card fade-in">
+            <h3>Silver Citrus</h3>
+            <p>Fresh citrus notes layered with subtle metallic accords.</p>
+        </div>
+    </div>
+</section>
+
+<div class="image-section">
+    <h2>Crafted for Distinction</h2>
+</div>
+
+<section>
+    <h2 class="section-title fade-in">Our Philosophy</h2>
+    <div class="grid">
+        <div class="card fade-in">
+            <h3>Precision</h3>
+            <p>Every scent is engineered with meticulous attention to detail.</p>
+        </div>
+        <div class="card fade-in">
+            <h3>Luxury</h3>
+            <p>Only the finest ingredients sourced globally.</p>
+        </div>
+        <div class="card fade-in">
+            <h3>Identity</h3>
+            <p>Your fragrance is your signature — unforgettable and unique.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 NOIR ESSENCE — All Rights Reserved
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+
+const appearOptions = {
+    threshold: 0.2
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+    });
+}, appearOptions);
+
+faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>
